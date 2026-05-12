@@ -1,0 +1,23 @@
+{
+  "target_job": "Creative Technologist",
+  "resources": [
+    {
+      "skill": "webgl",
+      "best_resource_title": "WebGL Fundamentals",
+      "best_resource_url": "https://webglfundamentals.org/",
+      "why": "This resource provides a comprehensive and beginner-friendly introduction to WebGL, making it ideal for building foundational skills."
+    },
+    {
+      "skill": "javascript",
+      "best_resource_title": "JavaScript.info",
+      "best_resource_url": "https://javascript.info/",
+      "why": "This comprehensive and up-to-date resource covers everything from basics to advanced topics, making it ideal for mastering JavaScript."
+    },
+    {
+      "skill": "python",
+      "best_resource_title": "Python for Everybody - Coursera",
+      "best_resource_url": "https://www.coursera.org/specializations/python",
+      "why": "This course offers a comprehensive introduction to Python, ideal for building a strong foundation for a Creative Technologist."
+    }
+  ]
+}

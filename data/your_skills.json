@@ -1,0 +1,35 @@
+{
+  "name": "Meerim Mazaripova",
+  "hard_skills": [
+    "UI/UX Design",
+    "Front-end Development",
+    "3D Modeling",
+    "Database Systems",
+    "Object Oriented Programming"
+  ],
+  "soft_skills": [
+    "Creative Thinking",
+    "Critical Thinking",
+    "Communication",
+    "Public Speaking"
+  ],
+  "tools": [
+    "Figma",
+    "Blender",
+    "SQL"
+  ],
+  "education": [
+    "Bachelor of Engineering in Computer Science - Ala-Too International University"
+  ],
+  "experience_years": 1,
+  "languages": [
+    "English",
+    "Russian",
+    "Kyrgyz",
+    "Turkish"
+  ],
+  "top_strengths": [
+    "Creative Design Solutions",
+    "User-Centered Designs"
+  ]
+}

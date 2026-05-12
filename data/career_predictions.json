@@ -1,0 +1,32 @@
+{
+  "user_name": "Meerim Mazaripova",
+  "top_jobs": [
+    {
+      "job_title": "Creative Technologist",
+      "match_score": 42.8,
+      "missing_skills": [
+        "webgl",
+        "javascript",
+        "python"
+      ]
+    },
+    {
+      "job_title": "Product Designer",
+      "match_score": 29.9,
+      "missing_skills": [
+        "prototyping",
+        "adobe xd",
+        "user research"
+      ]
+    },
+    {
+      "job_title": "Product Manager",
+      "match_score": 29.4,
+      "missing_skills": [
+        "agile",
+        "roadmapping",
+        "user research"
+      ]
+    }
+  ]
+}
